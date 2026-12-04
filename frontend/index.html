@@ -1,12 +1,26 @@
 <!DOCTYPE html>
 <html>
     <head>
-          <script src="index.js"></script>
         <link rel="stylesheet" href="index.css">
     </head>
     <body>
-        <h1>Welcome from Divya</h1>
-        <button onclick="onClick()">Click me</button>
-       
+<div class="navbar">
+    <a href="ask-gemini.html" target="_blank">AskGemini</a>
+    <a href="leetcode-stats.html" target="_blank">LeetcodeStats</a>
+    <a href="manage-users.html" target="_blank">ManageUserStats</a>
+    <a href="quip-posts.html" target="_blank">Quickposts</a>
+    <a href="codeforces-stats.html" target="_blank">CodeforcesStats</a>
+</div>
+<br>
+        <div class="user1">
+            <img id="user-image" src="john.png" alt="User image">
+<script src="index.js"></script>
+<h3 id="user-name">John Doe</h3>
+
+<p id="user-gender">Gender: Male</p>
+<button onclick="toggle()">Toggle User</button>
+       <br>
+       <button onclick="randomUser()">Random User</button>
+       </div>
     </body>
 </html>

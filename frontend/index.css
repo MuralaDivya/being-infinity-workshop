@@ -1,3 +1,41 @@
-h1{
-    color: blue;
+
+.user1{
+    border:solid;
+    border-radius: 25px;
+    overflow: hidden;
+    color:rgb(1, 7, 7);
+    border-width: 2px;
+    width: 400px;
+    text-align: center;
+    margin-right: auto;
+    margin-left: auto;
+}
+.user1 img{
+    width: 400px;
+}
+.user1 button{
+    padding: 10px;
+    width: 150px;
+    border-radius: 10px;
+    margin: 10px;
+}
+.user1 button:hover {
+    background-color: rgb(1, 7, 7);
+    color: rgb(255, 7, 7);
+}
+.navbar{
+    border: solid;
+    border-width: 2px;
+    color: #3426d4;
+    padding: 10px;
+    background-color: #e5a51b;
+    margin-right: auto;
+    margin-left: auto;
+    word-spacing: 10px;
+    text-align: center;
+}
+.navbar a{
+    text-decoration: none;
+    color: #3426d4;
+    font-weight: bold;
 }
