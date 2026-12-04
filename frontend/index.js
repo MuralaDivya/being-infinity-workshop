@@ -8,8 +8,13 @@ var users=[
         name:"Jane Smith",
         gender:"Female",
         image:"jane.png"
-    }
-];
+    },
+      {
+        name:"Alice Johnson",
+        gender:"Female",
+        image:"image.png"
+}
+]
 var card=0;
 function toggle(){
     card=(card+1)%users.length;
@@ -40,3 +45,23 @@ function randomUser() {
             console.log(err);
         });
 }
+function myrandomUser() {
+
+    fetch("/api/users/random")
+        .then(function(res) {
+            return res.json();
+        })
+        .then(function(data) {
+            var userImage = document.getElementById("user-image");
+            var userName = document.getElementById("user-name");
+            var userGender = document.getElementById("user-gender");
+
+            userImage.src = data.image;
+            userName.innerHTML = data.name;
+            userGender.innerHTML = data.gender;
+        })
+        .catch(function(err) {
+            console.log(err);
+        });
+}
+
